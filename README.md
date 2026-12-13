@@ -62,4 +62,4 @@ Each problem folder contains:
 Package everything as a ZIP archive named strictly as:
 `<Section Number>_<ID>_CSE315_<Student Name>.zip`
 
-Example: `4_2310145_CSE315_Tanvir_Ahmed.zip`
+Example: `2_2311960_CSE315_Md_Mahmudul_Hasan.zip`
