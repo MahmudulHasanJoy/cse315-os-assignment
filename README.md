@@ -4,12 +4,6 @@ This is my solution to the mandatory section (problems A–E) of the CSE315/CSC4
 Operating Systems programming assignment, adapted for Kali Linux 2026.3 running
 in VMware Workstation.
 
-## Reference
-
-This project follows the same structure and requirements as the reference
-assignment at https://github.com/syedmehedihussain/cse315-programming-assignment
-(Shahid Mahmudul Hasan, ID 2310690, Section 4).
-
 ## Problems
 
 | Folder | Problem | Language / Platform | Build & Run |
