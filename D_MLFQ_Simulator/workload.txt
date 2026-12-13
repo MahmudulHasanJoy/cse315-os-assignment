@@ -1,0 +1,23 @@
+# MLFQ workload file - one process per line: name arrival burst
+# Lines starting with # are comments.
+
+# Default built-in workload (exercises every rule)
+P1 0 28
+P2 1 20
+P3 2 3
+P4 3 6
+P5 4 15
+
+# Short jobs arriving every 3 ms from t=30 to keep Q1 busy (aging test)
+P6 30 4
+P7 33 4
+P8 36 4
+P9 39 4
+P10 42 4
+P11 45 4
+P12 48 4
+P13 51 4
+P14 54 2
+
+# Late arrival - CPU will be idle for a while before this
+P15 108 3

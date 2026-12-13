@@ -1,0 +1,9 @@
+# Default task set for the Real-Time Scheduler (Problem E)
+# Format: P name C T [D]   (periodic task: name, execution time, period, relative deadline)
+#         A name arrival C (aperiodic job: name, arrival time, execution time)
+# Lines starting with # are comments.
+
+# These tasks are schedulable under both RM and EDF (U < RM bound)
+P T1 1 4 4
+P T2 2 8 8
+P T3 3 20 20
